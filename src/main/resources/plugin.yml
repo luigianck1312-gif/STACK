@@ -1,5 +1,0 @@
-name: ItemStacker
-version: 1.0.0
-main: dev.itemstacker.ItemStacker
-api-version: '1.21'
-description: Stacka automaticamente gli oggetti nell'inventario
